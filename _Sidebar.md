@@ -1,5 +1,6 @@
 Sidebar
 
+# Página Principal
 [Principal](https://github.com/isaiaschavarria/Employee_Perks/wiki)
 
 # Ejemplos

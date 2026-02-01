@@ -2,10 +2,10 @@ Sidebar
 
 # Página Principal
 [Principal](https://github.com/isaiaschavarria/Employee_Perks/wiki)
->[Principal](https://github.com/isaiaschavarria/Employee_Perks/wiki)
-> > [Principal](https://github.com/isaiaschavarria/Employee_Perks/wiki)
+>[Diagramas](https://github.com/isaiaschavarria/Employee_Perks/wiki/Diagramas)
+> > [Imágenes](https://github.com/isaiaschavarria/Employee_Perks/wiki/Ejemplos-1)
 
-# Ejemplos
+# Otros Ejemplos
 
-[Ejemplos básicos](https://github.com/isaiaschavarria/Employee_Perks/wiki/Ejemplos-1)
+[Texto y Código](https://github.com/isaiaschavarria/Employee_Perks/wiki/Ejemplos-Texto)
 

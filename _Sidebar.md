@@ -2,6 +2,6 @@ Sidebar
 
 # Ejemplos
 
-[Ficha técnica](https://github.com/isaiaschavarria/Employee_Perks/wiki/Page-2)
+[Ejemplos básicos](https://github.com/isaiaschavarria/Employee_Perks/wiki/Ejemplos-1)
 
 # Análisis y Diseño

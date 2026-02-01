@@ -9,6 +9,7 @@
 <img width="512" height="512" alt="diagrama" src="https://github.com/user-attachments/assets/aead4f1a-9914-46ff-b120-3c5555358842" />
 <p>
 
-`python
-console.log("Pagina de Prueba")
-`
+```python
+def Test()
+    console.log("Pagina de Prueba")
+```

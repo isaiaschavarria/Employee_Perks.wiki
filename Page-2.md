@@ -13,3 +13,15 @@
 def Test()
     console.log("Pagina de Prueba")
 ```
+
+```csharp
+using System;
+
+public class Program
+{
+    public static void Main()
+    {
+        Console.WriteLine("¡Hola desde la Wiki!");
+    }
+}
+```
